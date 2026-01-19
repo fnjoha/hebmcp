@@ -31,8 +31,7 @@ export async function searchItems(client: HebClient, args: SearchArgs) {
       pageIndex: args.page,
       pageSize
     },
-    searchPageLayout,
-    includeUnitPriceDiff: false
+    searchPageLayout
   };
 
   if (args.searchMode) {
